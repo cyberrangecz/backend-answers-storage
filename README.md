@@ -41,7 +41,7 @@ Those arguments can be overwritten during the build of the image, by adding the 
 does not copy the configuration file, so mount it as described below:
 ```shell
 $ ./mvnw -ntp clean package -DskipTests -DskipChecks=true
-$ sudo docker build -f DockerfileStatic --build-arg JAR_FILE=target/answers-storage-2.0.0.jar -t answers-storage-image .
+$ sudo docker build -f DockerfileStatic --build-arg JAR_FILE=target/answers-storage-2.0.1.jar -t answers-storage-image .
 ```
 
 #### 3. Start the Project
